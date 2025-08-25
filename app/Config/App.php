@@ -17,7 +17,9 @@ class App extends BaseConfig
      * E.g., http://example.com/
      */
 
-    public string $baseURL = 'http://localhost:8081/';
+    // public string $baseURL = 'http://localhost:8081/';
+    public $baseURL = 'https://sun-minimeal.onrender.com/';
+
 
     /**
      * Allowed Hostnames in the Site URL other than the hostname in the baseURL.
