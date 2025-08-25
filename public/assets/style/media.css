@@ -1,0 +1,1389 @@
+@media (max-width: 575px) {
+   /* prodcut Scale Image  */
+.mainImageDiv {
+    min-height: 500px;
+    max-height: 500px;
+    object-fit: cover;
+    overflow: hidden;
+}
+.msgPrev{
+width: 40px;
+left: 0px;
+}
+.msgNext{
+width: 40px;
+right: 0px;
+}
+
+
+    /* Home  */
+    .sm-mt-250 {
+        margin-top: 250px;
+    }
+
+    .sm-mt-100 {
+        margin-top: 100px;
+    }
+
+    .sm-mt-150 {
+        margin-top: 150px;
+    }
+
+    .sm-pt-100 {
+        padding-top: 100px;
+    }
+
+    .sm-mb-20r {
+        margin-bottom: 20rem;
+    }
+
+    .sm-mb-15r {
+        margin-bottom: 15rem;
+    }
+
+
+    .ms-pt-92 {
+        padding-top: 92px;
+    }
+
+
+
+
+    .md-fs-11 {
+        font-size: 11px;
+    }
+
+    .md-fs-12 {
+        font-size: 12px;
+    }
+
+    .md-fs-13 {
+        font-size: 13px;
+    }
+
+    .md-fs-14 {
+        font-size: 14px;
+    }
+
+    .md-fs-15 {
+        font-size: 15px;
+    }
+
+    .md-fs-16 {
+        font-size: 16px;
+    }
+
+    .md-fs-18 {
+        font-size: 18px;
+    }
+
+    .md-fs-25 {
+        font-size: 25px;
+    }
+
+    .md-fs-20 {
+        font-size: 20px;
+    }
+
+    .md-fs-30 {
+        font-size: 30px;
+    }
+
+    .md-fs-35 {
+        font-size: 35px;
+    }
+
+    .md-fs-40 {
+        font-size: 40px;
+    }
+
+    .md-fs-50 {
+        font-size: 50px;
+    }
+
+    .md-fs-60 {
+        font-size: 60px;
+    }
+
+    #mainImage {
+        width: 100%;
+        height: 100%;
+    }
+
+    .md-lh-15 {
+        line-height: 15px;
+    }
+
+    .md-lh-14 {
+        line-height: 14px;
+    }
+
+    .md-lh-17 {
+        line-height: 17px;
+    }
+
+    .md-lh-18 {
+        line-height: 18px;
+    }
+
+    .md-lh-19 {
+        line-height: 19px;
+    }
+
+    .md-lh-20 {
+        line-height: 20px;
+    }
+
+    .md-lh-23 {
+        line-height: 23px;
+    }
+
+    .md-lh-24 {
+        line-height: 24px;
+    }
+
+    .md-lh-28 {
+        line-height: 28px;
+    }
+
+    .md-lh-30 {
+        line-height: 30px;
+    }
+
+    .md-lh-33 {
+        line-height: 33px;
+    }
+
+    .md-lh-38 {
+        line-height: 38px;
+    }
+
+    .md-lh-40 {
+        line-height: 40px;
+    }
+
+    .md-lh-48 {
+        line-height: 48px;
+    }
+
+    .md-lh-58 {
+        line-height: 58px;
+    }
+
+
+
+    .md-mt-150 {
+        margin-top: 110px;
+    }
+
+    .md-mb-150 {
+        margin-bottom: 110px;
+    }
+
+    .md-mt-30 {
+        margin-top: 30px;
+    }
+
+    .md-mt-70 {
+        margin-top: 70px;
+    }
+
+    .md-mt-170 {
+        margin-top: 170px;
+    }
+
+    .md-mb-30 {
+        margin-bottom: 30px;
+    }
+
+    .md-mb-200 {
+        margin-bottom: 200px !important;
+    }
+
+    .md-m-0 {
+        margin: 0px !important;
+    }
+
+    .md-mt-10 {
+        margin: 10px !important;
+    }
+
+    .md-p-0 {
+        padding: 0 !important;
+    }
+
+    .md-fd-column {
+        flex-direction: column !important;
+    }
+
+    .md-mt-110 {
+        margin-top: 110px;
+    }
+
+    .md-content-center {
+        display: flex;
+        justify-content: center;
+        align-items: center !important;
+    }
+
+    .section10-div {
+        padding: 50px 20px !important;
+    }
+
+
+    .position-ab {
+        position: absolute !important;
+        bottom: 0;
+    }
+
+    .position-re {
+        position: relative !important;
+    }
+
+   .msg-card-next {
+        position: absolute;
+        left: 330px;
+    }
+
+    .msg-card-next img {
+        position: absolute;
+        right: 0;
+    }
+
+    .msg-card-prev {
+        position: absolute;
+        right: 350px;
+    }
+
+    .msg-card-prev img {
+        position: absolute;
+        left: 0px;
+    } 
+
+
+
+    .heroMobImg {
+        left: 0px;
+        bottom: -100px;
+        max-width: 500px;
+    }
+
+    /* Quakitat Page  */
+
+    .tree {
+        bottom: 0px;
+        left: 45%;
+    }
+
+    /* section11 choc img's  */
+
+    .top-left {
+        top: -170px;
+        right: 40px;
+        max-width: 140px;
+
+    }
+
+    .top-right {
+        top: -100px;
+        left: 10px;
+        max-width: 150px;
+    }
+
+    .bottom-left {
+        bottom: -160px;
+        left: 30px;
+        max-width: 140px;
+    }
+
+    .bottom-right {
+        max-width: 150px;
+        right: 10px;
+        bottom: -100px;
+    }
+
+
+    .unsere_section07_img_left {
+        left: 72%;
+        bottom: -38px;
+        max-width: 102px;
+
+    }
+
+    .unsere_section07_img_right {
+        left: 36%;
+        bottom: -50px;
+        max-width: 114px;
+
+    }
+
+    .unsMiss_03_tree {
+        max-width: 280px;
+        bottom: 0;
+        right: 60px;
+    }
+
+    .unsMiss_08_choc {
+        left: -125px;
+        top: -80px;
+        max-width: 230px;
+    }
+
+    .unsMiss_08_sunOri {
+        bottom: -70px;
+        right: -50px;
+        max-width: 200px;
+    }
+
+
+    .fors_sec05_tree {
+        bottom: 0px;
+        left: 20%;
+        width: 100%;
+        max-width: 280px;
+
+    }
+
+    .fors_sec05_foodItem {
+        margin-top: -100px;
+    }
+
+    .fors_sec05_choc {
+        margin-top: -15px;
+    }
+
+    /* product section  */
+
+
+
+
+
+
+    .sec17_img {
+        top: -80px;
+        position: absolute;
+        max-width: 200px;
+        left: 0px;
+    }
+
+}
+@media (min-width: 576px) {
+   /* prodcut Scale Image  */
+.mainImageDiv {
+    min-height: 500px;
+    max-height: 500px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+    .sm-mt-170 {
+        margin-top: 170px;
+    }
+
+    .sm-mt-100 {
+        margin-top: 170px;
+    }
+
+    .sm-mt-150 {
+        margin-top: 150px;
+    }
+
+    .sm-mb-20r {
+        margin-bottom: 20rem;
+    }
+
+    .sm-mb-15r {
+        margin-bottom: 15rem;
+    }
+
+    .ms-pt-92 {
+        padding-top: 92px;
+    }
+     .sm-pt-150 {
+        padding-top: 150px;
+    }
+
+
+    .md-fs-11 {
+        font-size: 11px;
+    }
+
+    .md-fs-12 {
+        font-size: 12px;
+    }
+
+    .md-fs-13 {
+        font-size: 13px;
+    }
+
+    .md-fs-14 {
+        font-size: 14px;
+    }
+
+    .md-fs-15 {
+        font-size: 15px;
+    }
+
+    .md-fs-16 {
+        font-size: 16px;
+    }
+
+    .md-fs-18 {
+        font-size: 18px;
+    }
+
+    .md-fs-25 {
+        font-size: 25px;
+    }
+
+    .md-fs-20 {
+        font-size: 20px;
+    }
+
+    .md-fs-30 {
+        font-size: 30px;
+    }
+
+    .md-fs-40 {
+        font-size: 40px;
+    }
+
+    .md-fs-50 {
+        font-size: 50px;
+    }
+
+    .md-fs-60 {
+        font-size: 60px;
+    }
+
+
+    .md-lh-15 {
+        line-height: 15px;
+    }
+
+    .md-lh-17 {
+        line-height: 17px;
+    }
+
+    .md-lh-18 {
+        line-height: 18px;
+    }
+
+    .md-lh-19 {
+        line-height: 19px;
+    }
+
+    .md-lh-20 {
+        line-height: 20px;
+    }
+
+    .md-lh-24 {
+        line-height: 24px;
+    }
+
+    .md-lh-28 {
+        line-height: 28px;
+    }
+
+    .md-lh-30 {
+        line-height: 30px;
+    }
+
+    .md-lh-33 {
+        line-height: 33px;
+    }
+
+    .md-lh-38 {
+        line-height: 38px;
+    }
+
+    .md-lh-40 {
+        line-height: 40px;
+    }
+
+    .md-lh-48 {
+        line-height: 48px;
+    }
+
+    .md-lh-58 {
+        line-height: 58px;
+    }
+
+
+    .md-fw-500 {
+        font-weight: 500;
+        ;
+    }
+
+    .md-fw-400 {
+        font-weight: 400;
+        ;
+    }
+
+    .md-mt-30 {
+        margin-top: 30px;
+    }
+
+    .md-mt-10 {
+        margin-top: 10px;
+    }
+
+    .md-mt-70 {
+        margin-top: 70px;
+    }
+
+    .md-mt-170 {
+        margin-top: 170px;
+    }
+
+    .md-mb-30 {
+        margin-bottom: 30px;
+    }
+
+    .md-mb-90 {
+        margin-bottom: 90px;
+    }
+
+    .md-mb-200 {
+        margin-bottom: 200px !important;
+    }
+
+    .md-m-0 {
+        margin: 0px !important;
+    }
+
+    .md-mt-10 {
+        margin: 10px !important;
+    }
+
+    .md-p-0 {
+        padding: 0 !important;
+    }
+
+    .md-fd-column {
+        flex-direction: column !important;
+    }
+
+    .md-mt-150 {
+        margin-top: 150px;
+    }
+
+    .md-mb-150 {
+        margin-bottom: 110px;
+    }
+
+
+
+
+    .md-content-center {
+        display: flex;
+        justify-content: center;
+        align-items: center !important;
+    }
+
+    .section10-div {
+        padding: 50px 20px !important;
+    }
+
+    .position-ab {
+        position: absolute !important;
+        bottom: 0;
+    }
+
+    .position-re {
+        position: relative !important;
+    }
+
+
+
+
+
+
+    /* section11 choc img's  */
+
+    .top-left {
+        top: -180px;
+        right: 55px;
+        max-width: 140px;
+
+    }
+
+    .top-right {
+        top: -110px;
+        left: 20px;
+        max-width: 150px;
+    }
+
+    .bottom-left {
+        bottom: -180px;
+        left: 30px;
+        max-width: 140px;
+    }
+
+    .bottom-right {
+        max-width: 150px;
+        right: 20px;
+        bottom: -110px;
+    }
+
+
+  .msg-card-next {
+        position: absolute;
+        right: -20px;
+    }
+
+    .msg-card-prev {
+        position: absolute;
+        left: -20px;
+    } 
+
+    .heroMobImg {
+        left: 0px;
+        bottom: -160px;
+        max-width: 540px;
+
+    }
+
+    /* Quakitat Page  */
+
+    .tree {
+        bottom: 0px;
+        left: 55%;
+        max-width: 280px;
+    }
+
+
+    .unsere_section07_img_left {
+        left: 77%;
+        bottom: -44px;
+        max-width: 148px;
+
+    }
+
+    .unsere_section07_img_right {
+        left: 43%;
+        bottom: -50px;
+        max-width: 159px;
+
+    }
+
+    .unsMiss_03_tree {
+        max-width: 300px;
+        bottom: 0;
+        left: 180px;
+    }
+
+    .unsMiss_08_choc {
+        max-width: 300px;
+        bottom: 0;
+        left: 180px;
+    }
+
+    .unsMiss_08_sunOri {
+        max-width: 300px;
+        bottom: 0;
+        left: 180px;
+    }
+
+    .unsMiss_08_choc {
+        left: -150px;
+        top: -100px;
+        max-width: 280px;
+    }
+
+    .unsMiss_08_sunOri {
+        bottom: -50px;
+        right: -45px;
+        max-width: 280px;
+    }
+
+    .fors_sec05_tree {
+        bottom: 0px;
+        left: 25%;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .fors_sec05_foodItem {
+        margin-top: -100px;
+    }
+
+    .fors_sec05_choc {
+        margin-top: -15px;
+    }
+
+    /* product section  */
+
+
+
+
+    .sec17_img {
+        top: -80px;
+        position: absolute;
+        max-width: 200px;
+        left: 0px;
+    }
+
+
+}
+@media (min-width: 768px) {
+  /* prodcut Scale Image  */
+.mainImageDiv {
+    /* width: 80%; */
+    min-height: 500px;
+    max-height: 500px;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+
+    .fs-10 {
+        font-size: 10px;
+    }
+
+    .fs-11 {
+        font-size: 11px;
+    }
+
+    .fs-12 {
+        font-size: 12px;
+    }
+
+    .fs-13 {
+        font-size: 13px;
+    }
+
+    .fs-14 {
+        font-size: 14px;
+    }
+
+    .fs-15 {
+        font-size: 15px;
+    }
+
+    .fs-16 {
+        font-size: 16px;
+    }
+
+    .fs-18 {
+        font-size: 18px;
+    }
+
+    .fs-25 {
+        font-size: 25px;
+    }
+
+    .fs-20 {
+        font-size: 20px;
+    }
+
+    .fs-30 {
+        font-size: 30px;
+    }
+
+    .fs-35 {
+        font-size: 35px;
+    }
+
+    .fs-40 {
+        font-size: 40px;
+    }
+
+    .fs-45 {
+        font-size: 45px;
+    }
+
+    .fs-50 {
+        font-size: 50px;
+    }
+
+    .fs-60 {
+        font-size: 60px;
+    }
+
+    .fs-80 {
+        font-size: 80px;
+    }
+
+
+    .lh-15 {
+        line-height: 15px;
+    }
+
+    .lh-17 {
+        line-height: 17px;
+    }
+
+    .lh-18 {
+        line-height: 18px;
+    }
+
+    .lh-19 {
+        line-height: 19px;
+    }
+
+    .lh-24 {
+        line-height: 24px;
+    }
+
+    .lh-23 {
+        line-height: 24px;
+    }
+
+    .lh-28 {
+        line-height: 28px;
+    }
+
+    .lh-30 {
+        line-height: 30px;
+    }
+
+    .lh-33 {
+        line-height: 33px;
+    }
+
+    .lh-38 {
+        line-height: 38px;
+    }
+
+    .lh-40 {
+        line-height: 40px;
+    }
+
+    .lh-48 {
+        line-height: 48px;
+    }
+
+    .lh-58 {
+        line-height: 58px;
+    }
+
+    .lh-70 {
+        line-height: 70px;
+    }
+
+    .lh-88 {
+        line-height: 88px;
+    }
+
+    .mt-30 {
+        margin-top: 30px;
+    }
+
+    .mt-170 {
+        margin-top: 170px;
+    }
+
+    .pt-130 {
+        padding-top: 130px;
+    }
+
+    .mt-200 {
+        margin-top: 200px;
+    }
+
+
+    .p-5 {
+        padding: 48px !important;
+    }
+
+    .p-50 {
+        padding: 0px !important;
+    }
+
+    .section16-textDiv {
+        padding: 0 140px !important;
+    }
+
+    .section16-contentDiv {
+        padding: 50px 140px !important;
+    }
+
+    .md-mt-10 {
+        margin-top: 60px !important;
+        margin-bottom: 60px !important;
+    }
+
+    .md-mb-200 {
+        margin-bottom: 250px !important;
+        /* margin-top: 50px; */
+    }
+
+    .md-mt-10 {
+        margin: 20px !important;
+    }
+
+
+
+
+    .md-fd-row {
+        flex-direction: row !important;
+    }
+
+    .section10-div {
+        padding: 100px !important;
+    }
+
+
+    /* section11 choc img's  */
+
+    .top-left {
+        top: -170px;
+        right: 85px;
+        max-width: 170px;
+    }
+
+    .top-right {
+        top: -80px;
+        left: 20px;
+        max-width: 170px;
+    }
+
+    .bottom-left {
+        bottom: -160px;
+        left: 20px;
+        max-width: 170px;
+        ;
+    }
+
+    .bottom-right {
+        max-width: 170px;
+        right: 20px;
+        bottom: -70px;
+    }
+
+
+  .msg-card-next {
+        position: absolute;
+        right: 0;
+    }
+
+    .msg-card-next img {
+
+        position: absolute;
+        right: -40px;
+    }
+
+
+    .msg-card-prev {
+        position: absolute;
+        /* left: -75px; */
+        /* left: -120px; */
+        right: 73.8rem;
+    }
+
+    .msg-card-prev img {
+
+        position: absolute;
+        left: -20px;
+    } 
+
+
+    .heroImg {
+        left: 0px;
+        bottom: -150px;
+        max-width: 900px;
+
+    }
+
+    .tree {
+        bottom: 0px;
+        left: 45%;
+    }
+
+
+    .unsere_section07_img_left {
+        left: 78%;
+        max-width: 180px;
+        bottom: -59px;
+    }
+
+
+    .unsere_section07_img_right {
+        left: 47%;
+        bottom: -71px;
+        max-width: 195px;
+
+    }
+
+    .unsMiss_03_tree {
+
+        bottom: 0;
+        max-width: 350px;
+        left: 70px;
+    }
+
+    .unsMiss_08_choc {
+        left: -150px;
+        top: -80px;
+        max-width: 300px;
+    }
+
+    .unsMiss_08_sunOri {
+        bottom: -80px;
+        right: 15px;
+        max-width: 350px;
+    }
+
+    /* product section  */
+
+
+
+    .sec17_img {
+        top: -90px;
+        position: absolute;
+        max-width: 310px;
+        left: 0px;
+    }
+
+}
+@media (min-width: 992px) {
+
+
+    .mt-200 {
+        margin-top: 200px;
+    }
+
+    .mt-100 {
+        margin-top: 160px;
+    }
+
+    .mt-110 {
+        margin-top: 100px;
+    }
+
+    .mt-109 {
+        margin-top: 93px;
+    }
+
+    .lh-88 {
+        line-height: 88px;
+    }
+
+
+
+
+
+
+
+
+
+
+    .m-0 {
+        margin: 0 !important;
+    }
+
+    .jc-start {
+        justify-content: start !important;
+    }
+
+    .pb-200 {
+        padding-bottom: 200px;
+    }
+
+    .section08-img {
+        padding: 0 0 0 120px !important;
+    }
+
+    .mt-50 {
+        margin-top: 50px !important;
+    }
+
+    .mt-70 {
+        margin-top: 70px !important;
+    }
+
+    .fs-lg-80 {
+        font-size: 80px;
+    }
+
+    .gap-9 {
+        gap: 9rem !important;
+    }
+
+
+    .heroImg {
+
+        left: 0px;
+        bottom: -170px;
+        max-width: 1100px;
+
+    }
+
+     .msg-card-next {
+        position: absolute;
+        right: -27px;
+    }
+
+    .msg-card-next img {
+        position: absolute;
+        right: 0px;
+    }
+
+
+    .msg-card-prev {
+        position: absolute;
+        left: -27px;
+    }
+
+    .msg-card-prev img {
+        position: absolute;
+        left: 0px;
+    }
+
+    .tree {
+        bottom: 0px;
+        left: 26%;
+        width: 400px;
+    }
+
+    /* section11 choc img's  */
+
+    .top-left {
+        top: -190px;
+        right: 40px;
+        max-width: 170px;
+
+    }
+
+    .top-right {
+        top: -50px;
+        left: 50px;
+        max-width: 170px;
+    }
+
+    .bottom-left {
+        bottom: -170px;
+        left: 180px;
+        max-width: 170px;
+    }
+
+    .bottom-right {
+        max-width: 170px;
+        right: 50px;
+        bottom: -50px;
+    }
+
+
+
+    .unsere_section07_img_left {
+        left: -9%;
+        max-width: 491px;
+        bottom: -88px;
+
+    }
+
+    .unsere_section07_img_right {
+        left: -34%;
+        bottom: -90px;
+        max-width: 500px;
+
+    }
+
+    .unsMiss_08_sunOri {
+        bottom: -100px;
+        max-width: 300px;
+        left: 125px;
+    }
+
+    .unsMiss_08_choc {
+        left: -170px;
+        top: -115px;
+        max-width: 300px;
+    }
+
+    .fors_sec05_tree {
+        bottom: -48px;
+        left: 43%;
+        max-width: 400px;
+    }
+
+    .fors_sec05_foodItem {
+        margin-top: -100px;
+    }
+
+    .fors_sec05_choc {
+        margin-top: -45px;
+    }
+
+    /* product section  */
+
+
+
+    .sec17_img {
+        top: -120px;
+        position: absolute;
+        max-width: 340px;
+        left: 100px;
+    }
+
+}
+@media (min-width: 1200px) {
+
+
+    .mt-50 {
+        margin-top: 50px;
+    }
+
+    .mt-100 {
+        margin-top: 100px;
+    }
+
+    .mb-100 {
+        margin-bottom: 100px;
+    }
+      .pt-100{
+        padding-top: 100px;
+    }
+
+
+
+
+
+
+    .jc-start {
+        justify-content: start !important;
+    }
+
+    .heroImg {
+        left: 130px;
+        bottom: -130px;
+        max-width: 1000px;
+    }
+
+
+    .msg-card-next {
+        position: absolute;
+        right: -5rem;
+    }
+    .msg-card-next img {
+        position: absolute;
+        left: 22px;
+    }
+    .msg-card-prev {
+        position: absolute;
+        left: -5rem;
+    }
+    .msg-card-prev img {
+        position: absolute;
+        left: 22px;
+    }
+
+
+    /* Qualitat Page */
+    .tree {
+        bottom: 0px;
+        left: 30%;
+        width: 380px;
+    }
+
+    .unsere_section07_img_left {
+        left: 27%;
+        max-width: 128px;
+        bottom: -28px;
+    }
+
+
+    .unsere_section07_img_right {
+        left: -1%;
+        bottom: -36px;
+        max-width: 140px;
+
+    }
+
+    .unsMiss_08_choc {
+        left: -160px;
+        top: -90px;
+        max-width: 300px;
+    }
+
+    .unsMiss_08_sunOri {
+        bottom: -50px;
+        max-width: 300px;
+        left: 260px;
+    }
+
+    .fors_sec05_foodItem {
+        margin-top: -200px;
+    }
+
+    .fors_sec05_choc {
+        margin-top: -55px;
+    }
+
+}
+@media (min-width: 1400px) {
+    .mt-100 {
+        margin-top: 150px;
+    }
+
+
+    /* section11 choc img's  */
+
+    .top-left {
+        top: -170px;
+        right: 30px;
+        max-width: 160px;
+
+    }
+
+    .top-right {
+        top: -29px;
+        left: 100px;
+        max-width: 160px;
+    }
+
+    .bottom-left {
+        bottom: -170px;
+        left: 210px;
+        max-width: 160px;
+    }
+
+    .bottom-right {
+        max-width: 160px;
+        right: 250px;
+        bottom: -50px;
+    }
+
+    .heroImg {
+
+        left: 260px;
+        bottom: -190px;
+        max-width: 1000px;
+
+    }
+
+    .pt-150{
+        padding-top: 150px;
+    }
+
+
+}
+
+
+.fw-light {
+    font-weight: 300;
+}
+
+.fw-regular {
+    font-weight: 400;
+}
+
+.fw-medium {
+    font-weight: 500;
+}
+
+.fw-SemiBold {
+    font-weight: 600;
+}
+
+.fw-bold {
+    font-weight: 700;
+}
+
+
+
+
+
+    
+    

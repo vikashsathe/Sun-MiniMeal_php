@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33">
+  <g id="Gruppe_498" data-name="Gruppe 498" transform="translate(-873 -716)">
+    <g id="Gruppe_487" data-name="Gruppe 487" transform="translate(873.294 716)">
+      <g id="Ellipse_4" data-name="Ellipse 4" transform="translate(-0.294)" fill="none" stroke="#004e42" stroke-width="1">
+        <circle cx="16.5" cy="16.5" r="16.5" stroke="none"/>
+        <circle cx="16.5" cy="16.5" r="16" fill="none"/>
+      </g>
+    </g>
+    <path id="Icon_corebrands-youtube" data-name="Icon corebrands-youtube" d="M17.325,7.332a2.215,2.215,0,0,0-1.541-1.538,53.179,53.179,0,0,0-6.925-.369,51.792,51.792,0,0,0-6.929.369A2.214,2.214,0,0,0,.392,7.332a22.987,22.987,0,0,0-.385,4.282,23.3,23.3,0,0,0,.385,4.262A2.224,2.224,0,0,0,1.93,17.418a53.232,53.232,0,0,0,6.929.369,53.286,53.286,0,0,0,6.925-.369,2.224,2.224,0,0,0,1.541-1.541,23.185,23.185,0,0,0,.369-4.262,23.161,23.161,0,0,0-.369-4.282ZM7.087,14.262V8.956L11.7,11.615Z" transform="translate(880.994 720.574)" fill="#004e42"/>
+  </g>
+</svg>

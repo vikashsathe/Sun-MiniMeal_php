@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33">
+  <g id="Gruppe_496" data-name="Gruppe 496" transform="translate(0.294)">
+    <g id="Ellipse_4" data-name="Ellipse 4" transform="translate(-0.294)" fill="none" stroke="#004e42" stroke-width="1">
+      <circle cx="16.5" cy="16.5" r="16.5" stroke="none"/>
+      <circle cx="16.5" cy="16.5" r="16" fill="none"/>
+    </g>
+    <path id="Icon_corebrands-facebook" data-name="Icon corebrands-facebook" d="M18.407,9.2a9.2,9.2,0,1,0-10.642,9.09V11.865H5.428V9.2H7.766V7.175A3.246,3.246,0,0,1,11.24,3.6a14.2,14.2,0,0,1,2.062.179V6.04H12.14a1.33,1.33,0,0,0-1.5,1.438V9.2h2.552l-.41,2.66H10.642v6.429A9.207,9.207,0,0,0,18.407,9.2Z" transform="translate(7.472 7.472)" fill="#004e42"/>
+  </g>
+</svg>

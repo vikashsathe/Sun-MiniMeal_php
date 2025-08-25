@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="780" viewBox="0 0 1280 780">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#173d3d"/>
+      <stop offset="1" stop-color="#95a89e" stop-opacity="0.627"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rechteck_116" data-name="Rechteck 116" width="1280" height="780" opacity="0.658" fill="url(#linear-gradient)" style="mix-blend-mode: multiply;isolation: isolate"/>
+</svg>

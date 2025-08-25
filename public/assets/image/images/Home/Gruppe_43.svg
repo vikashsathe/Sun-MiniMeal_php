@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="14" viewBox="0 0 80 14">
+  <g id="Gruppe_43" data-name="Gruppe 43" transform="translate(-350 -5392)">
+    <text id="Verified_Buyer" data-name="Verified Buyer" transform="translate(367 5393)" fill="#e5bb12" font-size="10" font-family="Lato-Regular, Lato"><tspan x="0" y="10">Verified Buyer</tspan></text>
+    <path id="Icon_fa-solid-circle-check" data-name="Icon fa-solid-circle-check" d="M7,14A7,7,0,1,0,0,7,7,7,0,0,0,7,14Zm3.09-8.285-3.5,3.5a.654.654,0,0,1-.927,0l-1.75-1.75a.655.655,0,0,1,.927-.927L6.125,7.823,9.16,4.785a.655.655,0,1,1,.927.927Z" transform="translate(350 5392)" fill="#e5bb12"/>
+  </g>
+</svg>

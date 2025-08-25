@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="61" viewBox="0 0 61 61">
+  <g id="Gruppe_509" data-name="Gruppe 509" transform="translate(-610 -7203)">
+    <g id="Ellipse_9" data-name="Ellipse 9" transform="translate(610 7203)" fill="none" stroke="#004e42" stroke-width="2.25">
+      <circle cx="30.5" cy="30.5" r="30.5" stroke="none"/>
+      <circle cx="30.5" cy="30.5" r="29.375" fill="none"/>
+    </g>
+    <path id="Icon_core-euro" data-name="Icon core-euro" d="M22.219,8.438h4.219V6.188H22.219a12.114,12.114,0,0,0-11.334,7.875H7.313v2.25h2.974a12.106,12.106,0,0,0,0,3.938H7.313V22.5h3.572a12.114,12.114,0,0,0,11.334,7.875h4.219v-2.25H22.219A9.856,9.856,0,0,1,13.326,22.5H24.188V20.25H12.573a9.89,9.89,0,0,1,0-3.938H24.188v-2.25H13.326a9.856,9.856,0,0,1,8.893-5.625Z" transform="translate(621.562 7215.219)" fill="#004e42"/>
+  </g>
+</svg>

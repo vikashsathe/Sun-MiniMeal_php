@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="635" viewBox="0 0 1280 635">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.607" y1="-1.284" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#faed9e"/>
+      <stop offset="1" stop-color="#fffcf1"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="1" y1="-2.277" xlink:href="#linear-gradient"/>
+    <clipPath id="clip-path">
+      <rect id="Rechteck_186" data-name="Rechteck 186" width="1280" height="496" transform="translate(0 10585)" fill="url(#linear-gradient)"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Rechteck_153" data-name="Rechteck 153" width="1312.274" height="679.442" fill="none" stroke="#004e42" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <path id="Pfad_193" data-name="Pfad 193" d="M335.3,668.5v91.041c64.516.655,130.089-1.711,242.083,20.365C730.228,810.028,845.357,890.8,892.974,934.019c106.94-11.307,252.663-29.732,467.963-72.9,120.753-24.21,214.273-57.506,286.64-93.728V668.5Z" transform="translate(-335.301 -668.496)" fill="none" stroke="#004e42" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-4">
+      <path id="Pfad_220" data-name="Pfad 220" d="M335.3,668.5v364.637a1152.535,1152.535,0,0,1,162.678-44.551c324.943-64.075,378.466-30.069,857.055-126.026,124.064-24.873,219.381-59.338,292.544-96.713V668.5Z" transform="translate(-335.301 -668.496)" fill="none" stroke="#004e42" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Gruppe_482" data-name="Gruppe 482" transform="translate(0 -10043)">
+    <rect id="Rechteck_185" data-name="Rechteck 185" width="1280" height="635" transform="translate(0 10043)" fill="url(#linear-gradient-2)"/>
+    <g id="soil-illustration-grün" transform="translate(0 10182)">
+      <g id="Gruppe_maskieren_5" data-name="Gruppe maskieren 5" transform="translate(0 -10585)" clip-path="url(#clip-path)">
+        <g id="Gruppe_325" data-name="Gruppe 325" transform="translate(-350.577 9849.063)" opacity="0.152">
+          <g id="Gruppe_286" data-name="Gruppe 286" transform="translate(335.301 668.496)">
+            <g id="Gruppe_285" data-name="Gruppe 285" clip-path="url(#clip-path-2)">
+              <path id="Pfad_141" data-name="Pfad 141" d="M2276.567,619.386S2211.4,838.069,1735.818,933.421s-529.233,61.384-857.057,126.026S431.926,1280.974,19.606,1341.835" transform="translate(-715.55 -727.648)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_142" data-name="Pfad 142" d="M2257.827,630.323S2183.278,842.3,1722.556,934.674,1194.578,994.312,877,1056.935,428.119,1271.717,28.684,1330.679" transform="translate(-704.616 -714.475)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_143" data-name="Pfad 143" d="M2239.087,641.259s-83.934,205.273-529.792,294.667-526.726,57.892-834.06,118.493-450.923,208.044-837.472,265.1" transform="translate(-693.681 -701.302)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_144" data-name="Pfad 144" d="M2220.347,652.2s-93.318,198.567-524.317,284.982-525.469,56.146-822.559,114.728-452.966,201.3-826.631,256.456" transform="translate(-682.746 -688.129)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_145" data-name="Pfad 145" d="M2201.607,663.133s-102.7,191.863-518.838,275.3-524.215,54.4-811.06,110.961S416.7,1243.95,55.92,1297.206" transform="translate(-671.811 -674.956)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_146" data-name="Pfad 146" d="M2182.867,674.07s-112.087,185.157-513.36,265.612-522.961,52.656-799.562,107.2S412.892,1234.7,65,1286.048" transform="translate(-660.876 -661.782)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_147" data-name="Pfad 147" d="M2164.128,685.007S2042.659,863.46,1656.246,940.934s-521.706,50.908-788.063,103.432-459.1,181.074-794.106,230.525" transform="translate(-649.941 -648.609)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_148" data-name="Pfad 148" d="M2145.387,695.944s-130.854,171.747-502.4,246.243-520.454,49.162-776.565,99.665-461.14,174.333-783.264,221.881" transform="translate(-639.007 -635.435)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_149" data-name="Pfad 149" d="M2126.648,706.88S1986.41,871.923,1629.722,943.439s-519.2,47.416-765.066,95.9S401.472,1206.93,92.234,1252.575" transform="translate(-628.071 -622.263)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_150" data-name="Pfad 150" d="M2107.908,717.817S1958.285,876.154,1616.46,944.691s-517.946,45.67-753.567,92.132-465.228,160.85-761.581,204.594" transform="translate(-617.137 -609.09)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_151" data-name="Pfad 151" d="M2089.166,728.754S1930.159,880.387,1603.2,945.944s-516.693,43.924-742.071,88.367-467.271,154.107-750.737,195.95" transform="translate(-606.201 -595.916)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_152" data-name="Pfad 152" d="M2070.428,739.691s-168.392,144.93-480.494,207.5-515.435,42.181-730.57,84.6-469.312,147.363-739.9,187.3" transform="translate(-595.267 -582.743)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_153" data-name="Pfad 153" d="M2051.689,750.628s-177.774,138.223-475.015,197.819-514.182,40.435-719.072,80.836-471.356,140.624-729.056,178.662" transform="translate(-584.334 -569.569)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_154" data-name="Pfad 154" d="M2032.949,761.565S1845.791,893.084,1563.412,949.7s-512.928,38.689-707.573,77.071-473.4,133.881-718.214,170.019" transform="translate(-573.398 -556.396)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_155" data-name="Pfad 155" d="M2014.209,772.5S1817.666,897.315,1550.15,950.952s-511.674,36.943-696.074,73.306S378.632,1151.395,146.7,1185.63" transform="translate(-562.464 -543.224)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_156" data-name="Pfad 156" d="M1995.47,783.438S1789.542,901.548,1536.889,952.2s-510.42,35.2-684.576,69.538-477.487,120.4-696.531,152.731" transform="translate(-551.529 -530.05)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_157" data-name="Pfad 157" d="M1976.729,794.375s-215.312,111.4-453.1,159.082-509.165,33.451-673.077,65.773S371.021,1132.884,164.86,1163.315" transform="translate(-540.594 -516.877)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_158" data-name="Pfad 158" d="M1957.99,805.312s-224.7,104.7-447.625,149.4-507.913,31.707-661.579,62.008-481.572,106.913-674.847,135.444" transform="translate(-529.659 -503.703)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_159" data-name="Pfad 159" d="M1939.25,816.249S1705.171,914.243,1497.1,955.96s-506.658,29.961-650.08,58.242S363.408,1114.374,183.017,1141" transform="translate(-518.725 -490.53)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_160" data-name="Pfad 160" d="M1920.51,827.186s-243.463,91.29-436.671,130.027-505.4,28.215-638.579,54.477S359.6,1105.119,192.1,1129.844" transform="translate(-507.789 -477.356)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_161" data-name="Pfad 161" d="M1901.77,838.122s-252.848,84.584-431.193,120.343S966.43,984.934,843.5,1009.174s-487.7,86.687-642.323,109.51" transform="translate(-496.855 -464.184)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_162" data-name="Pfad 162" d="M1883.031,849.059s-262.232,77.88-425.714,110.658-502.893,24.723-615.584,46.945-489.744,79.945-631.479,100.866" transform="translate(-485.919 -451.011)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_163" data-name="Pfad 163" d="M1864.29,860s-271.617,71.174-420.236,100.972-501.639,22.979-604.086,43.179-491.787,73.2-620.637,92.225" transform="translate(-474.985 -437.837)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_164" data-name="Pfad 164" d="M1845.551,870.933s-281,64.47-414.758,91.288S930.4,983.454,838.205,1001.635s-493.833,66.461-609.8,83.579" transform="translate(-464.049 -424.664)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_165" data-name="Pfad 165" d="M1826.81,881.87s-290.383,57.764-409.28,81.6S918.4,982.961,836.442,999.122s-495.874,59.719-598.954,74.935" transform="translate(-453.115 -411.491)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_166" data-name="Pfad 166" d="M1808.071,892.807s-299.768,51.06-403.8,71.919-497.876,17.742-569.588,31.881-497.918,52.978-588.112,66.291" transform="translate(-442.18 -398.317)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_167" data-name="Pfad 167" d="M1789.331,903.743s-309.152,44.356-398.324,62.235-496.624,16-558.091,28.116-499.961,46.234-577.27,57.647" transform="translate(-431.245 -385.145)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_168" data-name="Pfad 168" d="M1770.591,914.68s-318.537,37.65-392.848,52.551-495.37,14.25-546.591,24.351-502,39.491-566.431,49" transform="translate(-420.312 -371.971)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_169" data-name="Pfad 169" d="M1751.851,925.617s-327.922,30.947-387.37,42.864-494.115,12.506-535.092,20.586-504.048,32.752-555.587,40.36" transform="translate(-409.376 -358.798)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_170" data-name="Pfad 170" d="M1733.111,936.554s-337.306,24.24-381.891,33.179-492.861,10.76-523.594,16.82-506.092,26.009-544.748,31.714" transform="translate(-398.442 -345.625)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_171" data-name="Pfad 171" d="M1714.372,947.491s-346.69,17.536-376.413,23.5S846.352,980,825.864,984.039s-508.135,19.267-533.906,23.072" transform="translate(-387.507 -332.451)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_172" data-name="Pfad 172" d="M1695.632,958.428s-356.072,10.831-370.935,13.811-490.352,7.268-500.6,9.287-510.179,12.526-523.064,14.426" transform="translate(-376.573 -319.278)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <line id="Linie_3" data-name="Linie 3" x1="1366.777" y2="15.431" transform="translate(-55.523 663.26)" fill="none" stroke="#004e42" stroke-width="1"/>
+            </g>
+          </g>
+          <g id="Gruppe_288" data-name="Gruppe 288" transform="translate(335.301 668.496)">
+            <g id="Gruppe_287" data-name="Gruppe 287" clip-path="url(#clip-path-3)">
+              <path id="Pfad_173" data-name="Pfad 173" d="M1479.443,854.213s-181.852-107.744-505.1-142.227c-289.219-30.854-589.981,72.642-589.981,72.642" transform="translate(-276.208 -623.031)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_174" data-name="Pfad 174" d="M1438.148,852.606S1264.355,749.288,956.72,716.161C681.32,686.472,393.9,784.439,393.9,784.439" transform="translate(-264.715 -617.833)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_175" data-name="Pfad 175" d="M1396.851,851S1231.12,752.108,939.095,720.337c-261.577-28.526-535.648,63.912-535.648,63.912" transform="translate(-253.22 -612.637)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_176" data-name="Pfad 176" d="M1355.555,849.394s-157.671-94.464-434.085-124.88c-247.762-27.36-508.48,59.547-508.48,59.547" transform="translate(-241.725 -607.441)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_177" data-name="Pfad 177" d="M1314.259,847.791s-149.61-90.038-410.413-119.1C669.9,702.5,422.534,783.875,422.534,783.875" transform="translate(-230.23 -602.247)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_178" data-name="Pfad 178" d="M1272.964,846.189S1131.416,760.578,886.22,732.874C666.1,707.845,432.077,783.69,432.077,783.69" transform="translate(-218.736 -597.056)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_179" data-name="Pfad 179" d="M1231.667,844.591S1098.179,763.406,868.6,737.059c-206.3-23.866-426.975,46.451-426.975,46.451" transform="translate(-207.242 -591.867)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_180" data-name="Pfad 180" d="M1190.37,843s-125.426-76.76-339.4-101.75c-192.482-22.7-399.807,42.084-399.807,42.084" transform="translate(-195.747 -586.68)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_181" data-name="Pfad 181" d="M1149.076,841.4s-117.367-72.334-315.728-95.968C654.683,723.9,460.706,783.156,460.706,783.156" transform="translate(-184.253 -581.498)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_182" data-name="Pfad 182" d="M1107.779,839.818s-109.3-67.907-292.059-90.185c-164.843-20.372-345.471,33.354-345.471,33.354" transform="translate(-172.758 -576.323)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_183" data-name="Pfad 183" d="M1066.482,838.238s-101.245-63.48-268.385-84.4c-151.025-19.205-318.305,28.989-318.305,28.989" transform="translate(-161.264 -571.152)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_184" data-name="Pfad 184" d="M1025.188,836.669S932,777.615,780.472,758.046c-137.2-18.039-291.137,24.624-291.137,24.624" transform="translate(-149.77 -565.991)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_185" data-name="Pfad 185" d="M983.891,835.11s-85.124-54.627-221.044-72.841C639.462,745.4,498.878,782.528,498.878,782.528" transform="translate(-138.275 -560.843)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_186" data-name="Pfad 186" d="M942.6,833.57s-77.062-50.2-197.372-67.058c-109.565-15.709-236.8,15.894-236.8,15.894" transform="translate(-126.78 -555.712)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_187" data-name="Pfad 187" d="M901.3,832.057s-69-45.774-173.7-61.276c-95.745-14.543-209.631,11.53-209.631,11.53" transform="translate(-115.285 -550.609)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_188" data-name="Pfad 188" d="M860,830.547S799.031,789.4,709.972,775.053c-81.954-13.2-182.465,7.162-182.465,7.162" transform="translate(-103.792 -545.509)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_189" data-name="Pfad 189" d="M818.707,829.159s-52.912-36.733-126.359-49.711c-68.138-12.039-155.3,2.8-155.3,2.8" transform="translate(-92.296 -540.53)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_190" data-name="Pfad 190" d="M777.41,827.942s-44.852-32.329-102.687-43.929c-54.318-10.892-128.129-1.567-128.129-1.567" transform="translate(-80.802 -535.722)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_191" data-name="Pfad 191" d="M736.114,827.172s-36.786-27.953-79.015-38.146c-40.494-9.773-100.963-5.934-100.963-5.934" transform="translate(-69.309 -531.363)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_192" data-name="Pfad 192" d="M694.819,827.62s-28.7-23.643-55.346-32.364-73.793-10.3-73.793-10.3" transform="translate(-57.813 -528.221)" fill="none" stroke="#004e42" stroke-width="1"/>
+            </g>
+          </g>
+          <g id="Gruppe_290" data-name="Gruppe 290" transform="translate(335.301 668.496)">
+            <g id="Gruppe_289" data-name="Gruppe 289" clip-path="url(#clip-path-4)">
+              <path id="Pfad_194" data-name="Pfad 194" d="M1234.5,1060.705S1196.929,938.211,980.878,846.8s-352.929-42.05-539.457-76.789S95.2,653.383,95.2,653.383" transform="translate(-624.495 -686.699)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_195" data-name="Pfad 195" d="M1211.3,1063.45s-36.586-122.062-248.54-213.475c-211.1-90.124-345.608-43.155-528.335-77.832-182.9-34.809-339.5-115.208-339.5-115.208" transform="translate(-624.841 -682.421)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_196" data-name="Pfad 196" d="M1188.088,1066.2s-35.256-122.406-243.454-213.043c-205.822-89.6-338.287-44.257-517.214-78.874C248.145,739.4,94.627,660.489,94.627,660.489" transform="translate(-625.189 -678.14)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_197" data-name="Pfad 197" d="M1164.88,1068.941S1130.788,946.59,926.512,856.331C725.8,767.649,595.544,810.968,420.417,776.412,244.771,741.458,94.339,664.041,94.339,664.041" transform="translate(-625.536 -673.862)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_198" data-name="Pfad 198" d="M1141.673,1071.686S1108.747,949.4,908.391,859.509C712.8,771.759,584.742,813.042,413.416,778.547,241.4,743.52,94.05,667.6,94.05,667.6" transform="translate(-625.884 -669.581)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_199" data-name="Pfad 199" d="M1118.467,1074.431s-31.758-122.221-228.2-211.743c-190.478-86.806-316.328-47.57-483.853-82-168.39-35.1-312.653-109.537-312.653-109.537" transform="translate(-626.232 -665.303)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_200" data-name="Pfad 200" d="M1095.26,1077.176s-30.585-122.144-223.114-211.311C686.78,780.016,563.137,817.19,399.414,782.818,234.651,747.643,93.474,674.7,93.474,674.7" transform="translate(-626.578 -661.022)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_201" data-name="Pfad 201" d="M1072.053,1079.921s-29.408-122.058-218.028-210.879c-180.256-84.879-301.688-49.777-461.612-84.09C231.278,749.7,93.185,678.253,93.185,678.253" transform="translate(-626.926 -656.744)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_202" data-name="Pfad 202" d="M1048.845,1082.666S1020.616,960.7,835.9,872.222c-175.148-83.9-294.448-50.522-450.493-85.135C227.822,752.13,92.9,681.805,92.9,681.805" transform="translate(-627.273 -652.466)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_203" data-name="Pfad 203" d="M1025.639,1085.411S998.592,963.552,817.78,875.4c-170.039-82.9-287.138-51.587-439.371-86.178-153.972-34.987-285.8-103.862-285.8-103.862" transform="translate(-627.619 -648.185)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_204" data-name="Pfad 204" d="M1002.431,1088.156S976.568,966.411,799.658,878.578c-164.933-81.888-279.83-52.652-428.25-87.223C221.052,756.335,92.321,688.911,92.321,688.911" transform="translate(-627.966 -643.906)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_205" data-name="Pfad 205" d="M979.224,1090.9S954.549,969.282,781.537,881.755C621.708,800.9,509.014,828.036,364.407,793.49,217.666,758.434,92.032,692.465,92.032,692.465" transform="translate(-628.314 -639.626)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_206" data-name="Pfad 206" d="M956.017,1093.646s-23.484-121.48-192.6-208.712c-154.731-79.811-265.215-54.79-406.011-89.31C214.281,760.533,91.743,696.017,91.743,696.017" transform="translate(-628.663 -635.347)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_207" data-name="Pfad 207" d="M932.809,1096.391s-22.292-121.328-187.518-208.28c-149.632-78.744-257.9-55.859-394.887-90.353-139.511-35.128-258.95-98.188-258.95-98.188" transform="translate(-629.009 -631.067)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_208" data-name="Pfad 208" d="M909.6,1099.136S888.5,977.974,727.171,891.289c-144.539-77.66-250.6-56.931-383.767-91.393-135.9-35.17-252.237-96.772-252.237-96.772" transform="translate(-629.356 -626.788)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_209" data-name="Pfad 209" d="M886.4,1101.88s-19.9-120.98-177.346-207.413C569.6,817.912,465.76,836.461,336.4,802.029c-132.28-35.21-245.522-95.353-245.522-95.353" transform="translate(-629.703 -622.509)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_210" data-name="Pfad 210" d="M863.189,1104.627S844.481,983.845,690.928,897.645C556.56,822.219,454.947,838.563,329.4,804.164,200.735,768.91,90.59,710.229,90.59,710.229" transform="translate(-630.051 -618.229)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_211" data-name="Pfad 211" d="M839.981,1107.372S822.47,986.806,672.8,900.825C543.515,826.549,444.13,840.662,322.4,806.3,197.347,771,90.3,713.781,90.3,713.781" transform="translate(-630.398 -613.951)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_212" data-name="Pfad 212" d="M816.776,1110.117S800.458,989.789,654.683,904C530.469,830.9,433.317,842.757,315.4,808.433c-121.436-35.349-225.386-91.1-225.386-91.1" transform="translate(-630.746 -609.67)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_213" data-name="Pfad 213" d="M793.568,1112.862S778.448,992.794,636.563,907.181c-119.155-71.9-214.058-62.33-328.166-96.614-117.823-35.4-218.672-89.68-218.672-89.68" transform="translate(-631.093 -605.392)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_214" data-name="Pfad 214" d="M770.36,1115.607S756.43,995.824,618.44,910.358c-114.1-70.669-206.75-63.416-317.047-97.656C187.186,777.249,89.437,724.441,89.437,724.441" transform="translate(-631.44 -601.111)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_215" data-name="Pfad 215" d="M747.153,1118.352S734.407,998.878,600.317,913.536c-109.056-69.408-199.44-64.508-305.923-98.7C183.8,779.327,89.148,727.993,89.148,727.993" transform="translate(-631.788 -596.833)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_216" data-name="Pfad 216" d="M723.945,1121.1s-11.567-119.135-141.75-204.382c-104.025-68.121-192.132-65.6-294.8-99.744C180.412,781.4,88.86,731.547,88.86,731.547" transform="translate(-632.135 -592.552)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_217" data-name="Pfad 217" d="M700.739,1123.842s-10.4-118.762-136.665-203.95c-99.008-66.8-184.824-66.7-283.684-100.785C177.027,783.47,88.572,735.1,88.572,735.1" transform="translate(-632.482 -588.274)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_218" data-name="Pfad 218" d="M677.531,1126.586s-9.243-118.357-131.579-203.516c-94.006-65.438-177.514-67.806-272.562-101.829-99.748-35.706-185.106-82.589-185.106-82.589" transform="translate(-632.829 -583.994)" fill="none" stroke="#004e42" stroke-width="1"/>
+              <path id="Pfad_219" data-name="Pfad 219" d="M654.325,1129.332s-8.1-117.911-126.5-203.084c-89.021-64.042-170.2-68.914-261.441-102.872C170.257,787.6,88,742.205,88,742.205" transform="translate(-633.177 -579.715)" fill="none" stroke="#004e42" stroke-width="1"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

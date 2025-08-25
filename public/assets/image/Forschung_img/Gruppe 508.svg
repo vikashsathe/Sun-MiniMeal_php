@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="61" height="61" viewBox="0 0 61 61">
+  <g id="Gruppe_508" data-name="Gruppe 508" transform="translate(-867 -7203)">
+    <g id="Ellipse_10" data-name="Ellipse 10" transform="translate(867 7203)" fill="none" stroke="#004e42" stroke-width="2.25">
+      <circle cx="30.5" cy="30.5" r="30.5" stroke="none"/>
+      <circle cx="30.5" cy="30.5" r="29.375" fill="none"/>
+    </g>
+    <g id="Icon_core-trash" data-name="Icon core-trash" transform="translate(882.5 7218.435)">
+      <path id="Pfad_292" data-name="Pfad 292" d="M6.75,29.274a1.347,1.347,0,0,0,1.289,1.394H22.961a1.347,1.347,0,0,0,1.289-1.394V10.688H6.75ZM8.5,12.546h14V28.809H8.5Z" transform="translate(-0.5 -1.663)" fill="#004e42"/>
+      <path id="Pfad_293" data-name="Pfad 293" d="M10.188,12.741h1.75V24.358h-1.75Zm3.938,0h1.75V24.358h-1.75Zm3.938,0h1.75V24.358h-1.75Zm.875-7.435V2.519a1.287,1.287,0,0,0-1.181-1.394H12.244a1.287,1.287,0,0,0-1.181,1.394V5.307H4.5V7.166h21V5.307ZM12.813,2.984h4.375V5.307H12.813Z" fill="#004e42"/>
+    </g>
+  </g>
+</svg>

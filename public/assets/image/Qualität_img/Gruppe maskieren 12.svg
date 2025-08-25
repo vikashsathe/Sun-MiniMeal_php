@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="797" viewBox="0 0 1280 797">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rechteck_235" data-name="Rechteck 235" width="1280" height="797" transform="translate(0 1142)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Pfad_108" data-name="Pfad 108" d="M0,1280.7H795.711V0H0Z" fill="none"/>
+    </clipPath>
+    <clipPath id="clip-path-3">
+      <rect id="Rechteck_132" data-name="Rechteck 132" width="803.171" height="1293.859" fill="none"/>
+    </clipPath>
+    <radialGradient id="radial-gradient" cx="0.5" cy="0.5" r="0.704" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.1" stop-color="#ddedea"/>
+      <stop offset="0.2" stop-color="#bedbd7"/>
+      <stop offset="0.3" stop-color="#a0cac4"/>
+      <stop offset="0.4" stop-color="#86bab2"/>
+      <stop offset="0.5" stop-color="#6da8a0"/>
+      <stop offset="0.6" stop-color="#56968d"/>
+      <stop offset="0.7" stop-color="#42857b"/>
+      <stop offset="0.8" stop-color="#2f7369"/>
+      <stop offset="0.9" stop-color="#1e5f55"/>
+      <stop offset="1" stop-color="#124b41"/>
+    </radialGradient>
+  </defs>
+  <g id="Gruppe_maskieren_12" data-name="Gruppe maskieren 12" transform="translate(0 -1142)" clip-path="url(#clip-path)">
+    <g id="Gruppe_468" data-name="Gruppe 468" transform="translate(-32.276 1565.79)">
+      <rect id="Rechteck_174" data-name="Rechteck 174" width="1280" height="797" transform="translate(32.276 -423.79)" fill="#004e42"/>
+      <g id="Gruppe_228" data-name="Gruppe 228" transform="translate(1312.276 -423.586) rotate(90)" clip-path="url(#clip-path-2)">
+        <g id="Gruppe_227" data-name="Gruppe 227" transform="translate(-3.73 -9.608)" opacity="0.4" style="mix-blend-mode: multiply;isolation: isolate">
+          <g id="Gruppe_226" data-name="Gruppe 226">
+            <g id="Gruppe_225" data-name="Gruppe 225" clip-path="url(#clip-path-3)">
+              <g id="Gruppe_224" data-name="Gruppe 224" transform="translate(3.73 9.608)" clip-path="url(#clip-path-2)">
+                <g id="Gruppe_223" data-name="Gruppe 223">
+                  <path id="Pfad_106" data-name="Pfad 106" d="M0,0H795.711V1280.7H0Z" fill="url(#radial-gradient)"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

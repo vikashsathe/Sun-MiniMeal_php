@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="802" viewBox="0 0 1280 802">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1.607" y1="-1.284" x2="0.5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#faed9e"/>
+      <stop offset="1" stop-color="#fffcf1"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rechteck_145" data-name="Rechteck 145" width="1280" height="802" fill="url(#linear-gradient)"/>
+</svg>

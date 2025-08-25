@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33">
+  <g id="Gruppe_495" data-name="Gruppe 495" transform="translate(-648 -7096)">
+    <g id="Gruppe_318" data-name="Gruppe 318" transform="translate(648 7096)">
+      <g id="Ellipse_3" data-name="Ellipse 3" fill="none" stroke="#004e42" stroke-width="1">
+        <circle cx="16.5" cy="16.5" r="16.5" stroke="none"/>
+        <circle cx="16.5" cy="16.5" r="16" fill="none"/>
+      </g>
+    </g>
+    <path id="Icon_simple-x" data-name="Icon simple-x" d="M10.955,1.73h2.133L8.428,7.056,13.91,14.3H9.618l-3.362-4.4L2.409,14.3H.275l4.984-5.7L0,1.73H4.4L7.44,5.748Zm-.748,11.3h1.182L3.759,2.939H2.491Z" transform="translate(657.116 7104.906)" fill="#004e42"/>
+  </g>
+</svg>
